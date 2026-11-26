@@ -1,31 +1,41 @@
 # Judul Website: Myahealthy Food - Website Bantu Pola Hidup Sehat
 
-### Website
-
-<!-- <p align="center">
+<!-- <p>
   <img src="src/images/Mockups Website.jpg" alt="Mockups Website" width="900">
 </p> -->
 
 ## Teknologi yang digunakan
 
-1. Figma
-2. HTML5
-3. Tailwind V4
-4. JavaScript ES6+
+| Technology   | Description                                 |
+| ------------ | ------------------------------------------- |
+| Figma        | Tools untuk Design Website                  |
+| HTML5        | Struktur dan semantic markup website        |
+| Tailwind CSS | Utility-first CSS framework untuk styling   |
+| JavaScript   | Bahasa pemrograman untuk interaktivitas     |
 
 ## Cara Menjalankan Project Myahealthy
 
 ### 1. Clone Repository
 
-Clone Repository Myanastudy:
+Buka terminal, kemudian jalankan perintah berikut:
 
 ```bash
 git clone https://github.com/igedemahayana/Myahealthy-Food.git
 ```
 
-### 2. Buka Project di IDE
+### 2. Open Project in Visual Studio Code
 
-Buka menggunakan Visual Studio Code
+Masuk ke direktori project:
+
+```bash
+cd Myahealthy-Food
+```
+
+Kemudian buka project menggunakan Visual Studio Code:
+
+```bash
+code . -r
+```
 
 ### 3. Install Extension Live Server
 
@@ -35,18 +45,6 @@ Jika menggunakan Visual Studio Code:
 2. Cari Live Server
 3. Install extension tersebut
 
-<!-- <p align="center">
-  <img src="src/images/Extension_Live_Server.png" alt="Hero Section" width="900">
-</p> -->
-
-### 4. Jalankan Website
-
-Setelah extension terinstall:
-
-<!-- <p align="center">
-  <img src="" alt="Go Live" width="900">
-</p> -->
-
-### 5. Website Berhasil Dijalankan
+### 4. Website Berhasil Dijalankan
 
 Setelah berhasil, website akan otomatis terbuka di browser.
